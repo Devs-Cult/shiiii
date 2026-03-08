@@ -1,0 +1,8 @@
+body { font-family: 'Outfit', sans-serif; }
+.hero-gradient {
+  background: linear-gradient(135deg, #1a1c1e 0%, #2c2f33 100%);
+}
+
+.accent-gold { color: #d4af37; }
+.bg-gold { background-color: #d4af37; }
+.border-gold { border-color: #d4af37; }
